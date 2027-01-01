@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+
+    <!-- =====================================================
+         CONFIGURACIÓN GENERAL
+    ====================================================== -->
+
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+
+    <link
+      rel="icon"
+      type="image/png"
+      href="%BASE_URL%favicon.png"
+    />
+
+    <!-- =====================================================
+         SEO BASE
+         React reemplaza estos valores según la página.
+    ====================================================== -->
+
+    <title>Repuestos para Laptops en Perú | Zentrix Parts</title>
+
+    <meta
+      name="description"
+      content="Compra repuestos para laptops en Perú: tapas, pantallas, baterías, teclados, bisagras, cargadores, coolers, flex, touchpads, memorias RAM, SSD y más."
+    />
+
+    <meta
+      name="keywords"
+      content="repuestos para laptops, repuestos laptop Perú, tapas laptop, pantallas laptop, baterías laptop, teclados laptop, bisagras laptop, cargadores laptop, cooler laptop, repuestos Lenovo, repuestos HP, repuestos Dell, Zentrix Parts"
+    />
+
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large"
+    />
+
+    <meta
+      name="author"
+      content="Zentrix Parts"
+    />
+
+    <!--
+      IMPORTANTE:
+
+      NO colocamos aquí:
+
+      <link rel="canonical" href="...">
+
+      porque este index.html es utilizado también por:
+      /productos/610
+      /productos/576
+      /productos/605
+      etc.
+
+      SEOManager y ProductDetail generan la canonical
+      correspondiente según la URL.
+    -->
+
+    <!-- =====================================================
+         OPEN GRAPH BASE
+    ====================================================== -->
+
+    <meta
+      property="og:title"
+      content="Repuestos para Laptops en Perú | Zentrix Parts"
+    />
+
+    <meta
+      property="og:description"
+      content="Encuentra pantallas, baterías, teclados, bisagras, cargadores y otros repuestos para laptops en Perú."
+    />
+
+    <meta
+      property="og:type"
+      content="website"
+    />
+
+    <meta
+      property="og:site_name"
+      content="Zentrix Parts"
+    />
+
+    <meta
+      property="og:image"
+      content="https://parts.zentrixlatam.com/favicon.png"
+    />
+
+    <meta
+      property="og:locale"
+      content="es_PE"
+    />
+
+    <!--
+      Tampoco dejamos og:url fijo porque React
+      lo actualiza según la página.
+    -->
+
+    <!-- =====================================================
+         TWITTER / X
+    ====================================================== -->
+
+    <meta
+      name="twitter:card"
+      content="summary_large_image"
+    />
+
+    <meta
+      name="twitter:title"
+      content="Repuestos para Laptops en Perú | Zentrix Parts"
+    />
+
+    <meta
+      name="twitter:description"
+      content="Repuestos para laptops: pantallas, baterías, teclados, bisagras, cargadores y más."
+    />
+
+    <meta
+      name="twitter:image"
+      content="https://parts.zentrixlatam.com/favicon.png"
+    />
+
+    <!-- =====================================================
+         ORGANIZATION SCHEMA
+    ====================================================== -->
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Zentrix Parts",
+        "url": "https://parts.zentrixlatam.com/",
+        "logo": "https://parts.zentrixlatam.com/favicon.png",
+        "description": "Venta de repuestos y componentes para laptops en Perú.",
+        "areaServed": {
+          "@type": "Country",
+          "name": "Perú"
+        },
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "Zentrix Latam",
+          "url": "https://www.zentrixlatam.com/"
+        }
+      }
+    </script>
+
+  </head>
+
+  <body>
+    <div id="root"></div>
+
+    <script
+      type="module"
+      src="/src/main.tsx"
+    ></script>
+  </body>
+</html>

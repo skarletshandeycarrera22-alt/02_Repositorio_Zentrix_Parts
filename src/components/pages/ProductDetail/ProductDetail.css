@@ -1,0 +1,345 @@
+.product-page {
+  width: 100%;
+  background-color: #f8fafc;
+  color: #1e293b;
+  font-family: inherit;
+  padding-bottom: 60px;
+}
+
+.product-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header oscuro */
+.product-hero-header {
+  background-color: #0b1329;
+  padding: 24px 0 28px;
+  color: #ffffff;
+}
+
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.75rem;
+  color: #94a3b8;
+  font-family: monospace;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.breadcrumbs a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.breadcrumbs .current {
+  color: #cbd5e1;
+}
+
+.hero-title {
+  font-size: 1.85rem;
+  font-weight: 800;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+/* Grid de contenido */
+.product-main-content {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 36px;
+  margin-top: 32px;
+}
+
+@media (max-width: 880px) {
+  .product-main-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Columna Izquierda */
+.image-viewer-card {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 20px;
+  border: 1px solid #e2e8f0;
+}
+
+.main-image-container {
+  width: 100%;
+  height: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f1f5f9;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.main-image {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.thumbnail-list {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.thumbnail-btn {
+  width: 90px;
+  height: 70px;
+  border-radius: 6px;
+  border: 2px solid transparent;
+  background: #f1f5f9;
+  cursor: pointer;
+  padding: 2px;
+  overflow: hidden;
+}
+
+.thumbnail-btn.active {
+  border-color: #0284c7;
+}
+
+.thumbnail-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.notice-banner {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  color: #0369a1;
+  padding: 12px 16px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  margin-top: 20px;
+}
+
+.share-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  font-size: 0.85rem;
+  color: #475569;
+}
+
+.share-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-share {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Columna Derecha */
+.badges-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.badge-code {
+  background: #e0f2fe;
+  color: #0284c7;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+.badge-serie {
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 0.72rem;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-family: monospace;
+}
+
+.product-title {
+  font-size: 1.7rem;
+  font-weight: 800;
+  margin: 6px 0;
+  color: #0f172a;
+}
+
+.product-subtitle {
+  color: #64748b;
+  font-size: 0.85rem;
+  margin: 0 0 16px;
+}
+
+.tax-label {
+  font-size: 0.75rem;
+  color: #64748b;
+}
+
+.stock-badge {
+  background: #022c22;
+  color: #34d399;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+.dispatch-info {
+  margin-top: 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #0369a1;
+  margin-top: 10px;
+}
+
+.features-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #ffffff;
+  margin-top: 20px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.features-card h3 {
+  font-size: 0.9rem;
+  margin: 0 0 12px;
+  color: #0f172a;
+}
+
+.features-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.features-card li {
+  display: flex;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: #334155;
+}
+
+.check-icon {
+  color: #0284c7;
+  font-weight: 800;
+}
+
+/* Tabla de Ficha Técnica */
+.spec-table {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.spec-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 9px 14px;
+  font-size: 0.8rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.spec-row:last-child {
+  border-bottom: none;
+}
+
+.spec-name {
+  color: #64748b;
+}
+
+.spec-val {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.font-mono {
+  font-family: monospace;
+}
+
+.text-blue {
+  color: #0284c7;
+}
+
+/* Contador y Botón CTA */
+.quantity-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.quantity-counter {
+  display: flex;
+  align-items: center;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.quantity-counter button {
+  background: none;
+  border: none;
+  padding: 8px 14px;
+  font-size: 1rem;
+  cursor: pointer;
+  color: #334155;
+}
+
+.qty-value {
+  padding: 0 10px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.quantity-legend {
+  font-size: 0.78rem;
+  color: #64748b;
+  font-family: monospace;
+}
+
+.btn-whatsapp-cta {
+  width: 100%;
+  background: #000000;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 14px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-whatsapp-cta:hover {
+  background: #1e293b;
+}

@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap');
+
+/* En Coverage.css */
+.coverage-main {
+  width: 100%;
+  min-height: 1; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+.pp-main-container {
+  max-width: 1240px;
+  width: 100%;
+  margin: 0 auto 80px auto;
+  padding: 40px 24px 0 24px;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  color: #1e293b;
+  box-sizing: border-box;
+}
+
+.pp-main-container * {
+  box-sizing: border-box;
+}
+
+/* Encabezado */
+.pp-header {
+  margin-bottom: 32px;
+}
+
+.pp-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1e2640;
+  margin: 0 0 8px 0;
+  letter-spacing: -0.02em;
+}
+
+.pp-subtitle {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0;
+  max-width: 650px;
+  line-height: 1.5;
+}
+
+/* Grilla de Políticas (3 columnas en desktop) */
+.pp-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  align-items: stretch;
+}
+
+@media (min-width: 768px) {
+  .pp-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .pp-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Tarjeta individual */
+.pp-card {
+  background-color: #ffffff;
+  border: 1px solid #edf2f7;
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 4px 16px -2px rgba(0, 0, 0, 0.03);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pp-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.06);
+}
+
+/* Cabecera de cada tarjeta */
+.pp-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.pp-icon-badge {
+  background-color: #eff6ff;
+  border-radius: 8px;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pp-ref-badge {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  font-weight: 600;
+  color: #3b82f6;
+  background-color: #eff6ff;
+  padding: 3px 8px;
+  border-radius: 4px;
+  letter-spacing: 0.05em;
+}
+
+/* Cuerpo de tarjeta */
+.pp-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-grow: 1;
+  margin-bottom: 20px;
+}
+
+.pp-section-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #2563eb;
+  letter-spacing: 0.06em;
+}
+
+.pp-card-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 4px 0;
+  letter-spacing: -0.01em;
+}
+
+/* Cajas de texto interno */
+.pp-content-box {
+  background-color: #f6f8fc;
+  border-radius: 8px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.pp-box-icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.pp-warning-icon {
+  stroke: #ef4444;
+}
+
+.pp-content-box p {
+  margin: 0;
+  font-size: 11.5px;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.pp-content-box p a {
+  color: #2563eb;
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.pp-content-box p strong {
+  color: #0f172a;
+}
+
+/* Horarios en Card 6 */
+.pp-schedule-box {
+  background-color: #f6f8fc;
+  border-radius: 8px;
+  padding: 10px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11.5px;
+  color: #475569;
+}
+
+.pp-schedule-box strong {
+  color: #2563eb;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+}
+
+.pp-footer-note {
+  font-size: 11.5px;
+  color: #64748b;
+  line-height: 1.5;
+  margin: 4px 0 0 0;
+}
+
+/* Footer técnico de cada tarjeta */
+.pp-card-footer {
+  border-top: 1px solid #f1f5f9;
+  padding-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 10px;
+  font-weight: 600;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.pp-footer-left {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #475569;
+}
+
+.pp-footer-right {
+  color: #2563eb;
+}
+
+.page-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.pp-main-container,
+.pm-main-container,
+.coverage-main {
+  flex: 1;
+}

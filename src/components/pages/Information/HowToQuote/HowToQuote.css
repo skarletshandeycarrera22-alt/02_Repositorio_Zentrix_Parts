@@ -1,0 +1,278 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap');
+
+.htq-main-container {
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto 80px auto; 
+  padding: 40px 24px 0 24px;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  color: #1e293b;
+  box-sizing: border-box;
+}
+
+.htq-main-container * {
+  box-sizing: border-box;
+}
+
+/* Header */
+.htq-header {
+  margin-bottom: 32px;
+}
+
+.htq-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1e2640;
+  margin: 0 0 4px 0;
+  letter-spacing: -0.02em;
+}
+
+.htq-subtitle-blue {
+  font-size: 16px;
+  font-weight: 700;
+  color: #2563eb;
+  margin: 0 0 8px 0;
+}
+
+.htq-description {
+  font-size: 13px;
+  color: #64748b;
+  margin: 0;
+  max-width: 650px;
+  line-height: 1.5;
+}
+
+/* Contenedor de pasos */
+.htq-steps-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Tarjeta Principal de Paso */
+.htq-card {
+  background-color: #ffffff;
+  border: 1px solid #edf2f7;
+  border-radius: 16px;
+  padding: 24px 28px;
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.03);
+}
+
+/* Encabezado del Paso */
+.htq-step-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.htq-step-badge {
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 800;
+  border-radius: 8px;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.htq-step-tag {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  color: #2563eb;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.htq-step-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+}
+
+.htq-step-text {
+  font-size: 13px;
+  color: #475569;
+  line-height: 1.6;
+  margin: 0 0 20px 0;
+}
+
+/* Canales de Contacto (Paso 1) */
+.htq-channels-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+.htq-channel-card {
+  background-color: #f6f8fc;
+  border-radius: 10px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.htq-channel-icon-box {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.htq-icon-blue {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.htq-icon-dark {
+  background-color: #1e293b;
+  color: #ffffff;
+}
+
+.htq-icon-light-blue {
+  background-color: #dbeafe;
+  color: #2563eb;
+}
+
+.htq-channel-label {
+  display: block;
+  font-size: 11px;
+  color: #64748b;
+  margin-bottom: 2px;
+}
+
+.htq-channel-value {
+  display: block;
+  font-size: 12px;
+  color: #1e293b;
+  font-weight: 700;
+}
+
+.htq-val-blue {
+  color: #2563eb;
+}
+
+/* Contenedor Número de Serie (Paso 2) */
+.htq-serial-container {
+  background-color: #f6f8fc;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.htq-serial-header {
+  margin-bottom: 16px;
+}
+
+.htq-serial-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10px;
+  font-weight: 700;
+  color: #2563eb;
+  background-color: #eff6ff;
+  padding: 3px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
+}
+
+.htq-serial-title {
+  font-size: 15px;
+  font-weight: 800;
+  color: #1e293b;
+  margin: 0 0 6px 0;
+}
+
+.htq-serial-desc {
+  font-size: 12px;
+  color: #64748b;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.htq-image-wrapper {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 16px;
+  border: 1px solid #edf2f7;
+}
+
+.htq-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  object-fit: contain;
+  max-height: 380px;
+}
+
+/* Banner Informativo Inferior */
+.htq-info-banner {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.htq-info-icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.htq-info-banner p {
+  font-size: 12px;
+  color: #475569;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.htq-badge-sn {
+  display: inline-block;
+  background-color: #eff6ff;
+  color: #2563eb;
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+  font-size: 11px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  margin: 0 2px;
+}
+
+/* Botón de Acción (Paso 3) */
+.htq-btn-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.htq-btn-action:hover {
+  background-color: #1d4ed8;
+}
+
+.htq-btn-action:active {
+  transform: scale(0.98);
+}

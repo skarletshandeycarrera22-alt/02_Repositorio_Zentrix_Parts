@@ -1,0 +1,94 @@
+.top-sales {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden; /* Evita que el scroll interno empuje la página global */
+  box-sizing: border-box;
+}
+
+.top-sales-header {
+  margin-bottom: 20px;
+}
+
+.top-sales-header h2 {
+  margin: 0 0 6px;
+  font-size: 1.5rem;
+  color: #0f172a;
+}
+
+.top-sales-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+/* Desktop */
+.top-sales-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.top-sales-item {
+  width: 100%;
+  min-width: 0; /* Clave en CSS Grid/Flex para evitar que el contenido desborde */
+}
+
+.top-sales-dots {
+  display: none;
+}
+
+/* Móvil y pantallas pequeñas (<= 768px y <= 400px) */
+@media (max-width: 768px) {
+  .top-sales-grid {
+    display: flex;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    gap: 0;
+    scrollbar-width: none;
+  }
+
+  .top-sales-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .top-sales-item {
+    /* Toma exactamente el 100% visible del contenedor padre */
+    flex: 0 0 100%;
+    width: 100%;
+    max-width: 100%;
+    min-width: 100%;
+    scroll-snap-align: start;
+    box-sizing: border-box;
+    padding: 0 4px;
+  }
+
+  .top-sales-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 14px;
+  }
+
+  .top-sales-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 9999px;
+    background-color: #cbd5e1;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    transition: all 0.25s ease;
+  }
+
+  .top-sales-dot.active {
+    width: 20px;
+    background-color: #0f172a;
+  }
+}

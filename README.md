@@ -1,12 +1,33 @@
-# Documentación Completa del Proyecto: ZT-Ecommerce (ZentrixParts)
+# Zentrix Parts
 
-## 1. Descripción General
-**ZT-Ecommerce** es una plataforma web de comercio electrónico moderna desarrollada para **ZentrixParts**. Su propósito principal es facilitar la búsqueda, filtrado, cotización y compra de componentes y repuestos tecnológicos de alta demanda (pantallas, baterías, cargadores, bisagras, teclados, covers y tarjetas) para marcas líderes del mercado como Acer, Apple, Asus, Dell, HP y Lenovo.
+**Zentrix Parts** es una plataforma web orientada al comercio electrónico, especializada en la venta de componentes, accesorios y productos tecnológicos para computadoras.
 
----
+El proyecto busca ofrecer una experiencia de navegación intuitiva, facilitando la exploración del catálogo de productos, la consulta de características y la búsqueda de artículos mediante categorías y marcas.
 
-## 2. Objetivo del Proyecto
-Brindar una interfaz de usuario rápida, robusta e intuitiva que optimice la experiencia de compra y cotización de repuestos para portátiles, ofreciendo flujos claros para clientes minoristas y mayoristas, soporte técnico integrado y catálogos dinámicos basados en datos estructurados.
+### 1. Características principales
+
+- Catálogo de productos tecnológicos.
+- Navegación por categorías.
+- Exploración de marcas.
+- Fichas de detalle de productos.
+- Sección de productos destacados y más vendidos.
+- Diseño web adaptable a diferentes dispositivos.
+- Interfaz organizada para facilitar la experiencia de compra.
+
+### Tecnologías utilizadas
+
+- React
+- TypeScript
+- Vite
+- HTML5
+- CSS3
+- React Router
+
+### 2. Objetivo del proyecto
+
+Desarrollar una plataforma web comercial que facilite la presentación y consulta de productos tecnológicos, proporcionando una estructura escalable y mantenible.
+
+**Proyecto desarrollado como parte del ecosistema Zentrix Latam.**
 
 ---
 
